@@ -1,0 +1,16 @@
+body {
+  background-color:rgb(135, 204, 226);
+  font-family: 'Comic Sans MS', cursive;
+  text-align: center;
+}
+h1 {
+color: rgb(132, 8, 163);
+}
+gif-container {
+ width: 100%;
+ height:250px;   
+}
+gif-container {
+  display: flex;
+  justify-content: space-between;
+}
